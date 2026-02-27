@@ -1,0 +1,8 @@
+python-telegram-bot==21.7
+beautifulsoup4==4.12.3
+requests==2.32.3
+python-dotenv==1.0.1
+schedule==1.2.2
+pytest==8.3.4
+pytest-asyncio==0.24.0
+openpyxl==3.1.5

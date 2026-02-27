@@ -1,0 +1,11 @@
+services:
+  krisha-bot:
+    build: .
+    container_name: krisha-bot
+    restart: always
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+      - ./exports:/app/exports
+      - ./logs:/app/logs
